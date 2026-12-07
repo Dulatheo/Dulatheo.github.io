@@ -1,12 +1,12 @@
 ---
-title: Privacy Policy — SwipeGallery
+title: Privacy Policy — Swipe & Clean Photos
 ---
 
 # Privacy Policy
 
-**SwipeGallery** · Last updated: December 7, 2026
+**Swipe & Clean Photos** · Last updated: December 7, 2026
 
-This policy explains how the SwipeGallery app ("the app", "we") for iOS and Android handles your information. In short: **your photos and videos stay on your device. We don't collect, store or sell your personal data.**
+This policy explains how the Swipe & Clean Photos app ("the app", "we") for iOS and Android handles your information. In short: **your photos and videos stay on your device. We don't collect, store or sell your personal data.**
 
 ## Data the app processes
 

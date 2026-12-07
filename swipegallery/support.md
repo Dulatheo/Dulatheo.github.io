@@ -1,8 +1,8 @@
 ---
-title: Support — SwipeGallery
+title: Support — Swipe & Clean Photos
 ---
 
-# SwipeGallery Support
+# Swipe & Clean Photos Support
 
 Need help or found a bug? Email **[d.yessilbayev@gmail.com](mailto:d.yessilbayev@gmail.com)** and include your device model, OS version and a short description of the problem. We usually reply within a few days.
 
@@ -23,7 +23,7 @@ Deleted items stay in Recently Deleted or the trash for 30 days. Empty it to get
 That's a system safeguard: the app can't delete your photos without your confirmation. On Android 8–9 the system doesn't show this dialog, so items are deleted as soon as you confirm in the app.
 
 **The app only shows some of my photos.**
-You probably allowed access to selected photos only. Tap **Select more photos** in the app, or give full access in your phone's Settings → SwipeGallery → Photos (iOS) or Settings → Apps → SwipeGallery → Permissions (Android).
+You probably allowed access to selected photos only. Tap **Select more photos** in the app, or give full access in your phone's Settings → Swipe & Clean → Photos (iOS) or Settings → Apps → Swipe & Clean → Permissions (Android).
 
 **Does the app upload my photos?**
 No. Everything stays on your device. See the [Privacy Policy](privacy).

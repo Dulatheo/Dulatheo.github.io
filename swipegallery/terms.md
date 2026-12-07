@@ -1,12 +1,12 @@
 ---
-title: Terms of Use — SwipeGallery
+title: Terms of Use — Swipe & Clean Photos
 ---
 
 # Terms of Use
 
-**SwipeGallery** · Last updated: December 7, 2026
+**Swipe & Clean Photos** · Last updated: December 7, 2026
 
-By downloading or using the SwipeGallery app ("the app"), you agree to these terms.
+By downloading or using the Swipe & Clean Photos app ("the app"), you agree to these terms.
 
 ## License
 

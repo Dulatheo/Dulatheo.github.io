@@ -10,7 +10,7 @@ title: Apps
 - [Terms of Use](documentscanner/terms)
 - [Support](documentscanner/support)
 
-## SwipeGallery
+## Swipe & Clean Photos
 
 - [Privacy Policy](swipegallery/privacy)
 - [Terms of Use](swipegallery/terms)
