@@ -4,9 +4,13 @@ title: Terms of Use — Swipe & Clean Photos
 
 # Terms of Use
 
-**Swipe & Clean Photos** · Last updated: December 7, 2026
+**Swipe & Clean Photos** · Last updated: December 9, 2026
 
 By downloading or using the Swipe & Clean Photos app ("the app"), you agree to these terms.
+
+## Who provides the app
+
+The app is provided by the developer named on its store page ("we", "us"). On Google Play, our trader details (name, address, phone number and email) are shown in the app's "App support" section.
 
 ## License
 
@@ -29,6 +33,10 @@ Your photos and videos belong to you and stay on your device. The app only shows
 ## Disclaimer
 
 The app is provided "as is". The space shown as freed is the size of the deleted items; your device gets the space back when the system empties Recently Deleted or the trash. To the extent permitted by law, we're not liable for any loss of data or for indirect or consequential damages arising from your use of the app.
+
+## Your rights as a consumer
+
+Nothing in these terms limits the rights you have under the mandatory consumer protection laws of your country, including in the European Union and the United Kingdom.
 
 ## Changes
 
